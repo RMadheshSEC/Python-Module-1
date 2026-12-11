@@ -23,3 +23,4 @@ else:
 <img width="1920" height="1080" alt="Screenshot 2026-12-11 175040" src="https://github.com/user-attachments/assets/afff19f6-8f29-4e66-857b-35b9b12baae6" />
 
 ## Result
+The program was executed successfully. It read the input, checked whether the number was divisible by 2 using a % 2 == 0, and printed the correct result (ODD for 7).
